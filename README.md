@@ -7,7 +7,7 @@
 ![Hardware](https://img.shields.io/badge/GPU-GeForce%20RTX%205080-76B900)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20WSH-0078D6)
 
-`freetoken-freerun` is a lightweight Windows startup setup that turns a consumer gaming PC into a dedicated, self-healing local AI server—running **Qwen3.6-35B-A3B-NVFP4** on **FreeToken** at a sustained **~130 tokens/sec** with zero manual babysitting.
+`freetoken-freerun` is a lightweight Windows startup setup that turns a consumer gaming PC into a dedicated, self-healing local AI server—running **Qwen3.6-35B-A3B-NVFP4** on **[FreeToken](https://github.com/FlashML-org/FreeToken)** at a sustained **~130 tokens/sec** with zero manual babysitting.
 
 ---
 
