@@ -1,0 +1,2 @@
+Set WshShell = CreateObject("WScript.Shell")
+WshShell.Run "C:\Users\leoni\AppData\Local\FreeToken\venv\Scripts\ft.exe serve --model C:\Users\leoni\.freetoken\models\Qwen3.6-35B-A3B-NVFP4 --host 0.0.0.0 --port 1919 --kv-reserve-tokens 177152 --moe-cache-size 3726 --memory-ratio 0.93", 1, False
